@@ -24,3 +24,5 @@ results/*
 
 # Environment variables
 .env
+
+.ipynb_checkpoints/
